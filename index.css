@@ -8,9 +8,10 @@ body {
   background-color: rgba(96, 113, 138, 0.042);
   font-family: Arial, Helvetica, sans-serif;
 }
-/* .container {
-  text-transform: capitalize;
-} */
+
+.navBar-text {
+  display: flex;
+}
 
 h1 {
   font-size: 1.5rem;
@@ -24,7 +25,7 @@ span {
 .navBar {
   background-color: white;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
   padding: 15px;
   text-transform: capitalize;
@@ -73,13 +74,19 @@ button:hover {
   color: white;
 }
 
+/* MOBILE NAV BAR */
+
+.mobile-nav-bar {
+  display: none;
+}
+
 /* HERO-SECTION */
 
 .hero-section {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: space-around;
   align-items: center;
-  margin: 20px;
+  margin: 50px auto;
   padding: 20px;
   gap: 20px;
 }
@@ -96,8 +103,8 @@ h3 {
   font-weight: 500;
 }
 
-.hero-name{
-    font: .90rem;
+.hero-name {
+  font-size: 1rem;
 }
 
 #hero-span {
@@ -111,16 +118,105 @@ h3 {
   line-height: 23px;
   color: rgba(71, 68, 68, 0.814);
   font-weight: 550;
-  font-size: 0.90rem;
+  font-size: 0.92rem;
+  margin-top: 10px;
 }
 
 .hero-img {
   width: 300px;
   height: 300px;
   border-radius: 50%;
-  margin-right: 20px;
 }
 
-.hero-btn{
-    margin-top: 15px;
+.hero-btn {
+  margin-top: 15px;
+}
+
+/* MAIN SECTION */
+
+.main-section {
+  margin: 50px auto;
+  padding: 20px;
+  width: 1150px;
+}
+
+.main-line {
+  /* width: 100px; */
+  height: 2px;
+  background-color: gray;
+}
+
+.main-p {
+  word-spacing: 6px;
+  line-height: 23px;
+  color: rgba(71, 68, 68, 0.814);
+  font-weight: 550;
+  font-size: 1rem;
+  margin-top: 20px;
+}
+
+.main-span {
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+/* .main-btn {
+  margin-top: 20px;
+  padding: 20px;
+} */
+
+.main-stacks {
+  margin-top: 30px;
+}
+
+.main-stack-heading {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.box {
+  width: 200px;
+  height: 4px;
+  background-color: gray;
+  margin-left: 10px;
+}
+
+h4 {
+  color: rgba(21, 21, 21, 0.805);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 2rem;
+}
+.img-box {
+  border: 2px silver solid;
+  width: 100px;
+  padding: 20px;
+  margin-top: 20px;
+  background-color: gray;
+  text-align: center;
+}
+
+.image-icon {
+  width: 50px;
+}
+
+h5 {
+  font-size: 1rem;
+  color: rgba(21, 21, 21, 0.805);
+  text-transform: uppercase;
+  margin: 10px;
+}
+
+.main-stack-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  
+}
+
+.icon-box {
+  width: 100px;
+  height: 2px;
+  background-color: blue;
+  border: 1px solid yellow;
 }
